@@ -1,0 +1,1 @@
+{"required":true,"package":"playeresp.mixin","client":["Keys","Render","HudHook","MineHook","GhostHook","GhostDisplayAccess","ChunkHook","LightHook","CamHook"],"injectors":{"defaultRequire":1}}

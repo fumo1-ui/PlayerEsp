@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"playeresp","version":"1.7.0","name":"Player ESP","environment":"client","mixins":["playeresp.mixins.json"],"depends":{"minecraft":"26.4.1","fabricloader":">=0.20.1","java":">=25"}}
